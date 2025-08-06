@@ -1,0 +1,65 @@
+.container {
+  min-height: 100vh;
+  background-color: #f5f7fa;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  background-color: #001529;
+  padding: 0 24px;
+}
+
+.headerTitle {
+  color: white;
+  font-size: 22px;
+  font-weight: bold;
+  margin-right: 30px;
+}
+
+.content {
+  padding: 60px 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.card {
+  width: 480px;
+  padding: 30px;
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.cardTitle {
+  display: flex;
+  align-items: center;
+  padding-bottom: 20px;
+}
+
+.avatar {
+  margin-right: 16px;
+  background-color: #1890ff;
+}
+
+.infoText {
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+}
+
+.infoText strong {
+  margin-left: 6px;
+}
+
+.actions {
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.logout{
+  padding: 20px 20px 20px 10px;
+}
